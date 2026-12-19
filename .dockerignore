@@ -1,0 +1,8 @@
+node_modules
+dist
+android-tv
+.git
+.github
+.aistudio
+*.log
+.env*
